@@ -37,3 +37,4 @@ thlog.aedi.ai
 thcl.aedi.ai
 thapi.aedi.ai
 thmagic.aedi.ai
+mnjura.com
